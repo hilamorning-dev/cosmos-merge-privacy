@@ -104,6 +104,14 @@
       font-size: 15px;
     }
 
+    code {
+      background: rgba(5, 217, 232, 0.12);
+      color: var(--cyan);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13.5px;
+    }
+
     a {
       color: var(--gold);
       text-decoration: underline;
@@ -155,7 +163,7 @@
       <p>
         This Privacy Policy explains how <strong>Cosmos Merge</strong> ("the App", "we", "our")
         handles information when you install and play the game on mobile devices. We respect your
-        privacy and aim to collect as little information as possible.
+        privacy and collect no personal information directly.
       </p>
     </section>
 
@@ -163,24 +171,31 @@
       <h2>2. Information We Collect Directly</h2>
       <p>
         <strong>Cosmos Merge does not require account creation</strong> and does not directly
-        collect, store on our own servers, or sell personal information such as your name, email
-        address, phone number, contacts, photos, or precise GPS location.
+        collect, transmit to our own servers, or sell personal information such as your name, email
+        address, phone number, contacts, photos, microphone audio, or precise GPS location.
       </p>
     </section>
 
     <section>
-      <h2>3. Local Data Storage on Your Device</h2>
+      <h2>3. Local Data Storage &amp; On-Device Processing</h2>
       <p>
-        To save your gameplay experience, the App stores the following data strictly
-        <strong>locally on your device</strong> using platform local storage:
+        To save your progress and provide core gameplay features, the App stores the following data
+        strictly <strong>locally on your device</strong> using platform local storage:
       </p>
       <ul>
-        <li>Best score, unlocked levels, and earned level stars.</li>
-        <li>Virtual Space Coins, power-up inventory counts, and unlocked/active worlds.</li>
+        <li>Best score, unlocked levels, sector gate progress, win streak, and earned level stars.</li>
+        <li>Virtual Space Coins, power-up inventory counts, and unlocked/active cosmic worlds.</li>
         <li>Codex discoveries (including golden variants).</li>
-        <li>Daily reward streak status and daily quest progress.</li>
-        <li>App preferences (sound, vibration, and language selection).</li>
+        <li>Daily login streak status, daily quest progress, timed chest cooldown, and daily ad bonus counters.</li>
+        <li>App preferences (sound, vibration, shake-to-shuffle toggle, and language selection).</li>
       </ul>
+      <p>
+        <strong>On-device sensors and integrity checks:</strong> If enabled in Settings, the App
+        uses your device's accelerometer strictly in real time on the device to detect physical
+        phone shakes for gameplay shuffling; motion data is never recorded, stored, or transmitted.
+        Local integrity and anti-tampering checks (such as save signature and basic environment
+        verification) also run strictly on your device and do not send reports to our servers.
+      </p>
       <div class="callout">
         <strong>How to delete your local data:</strong> You can erase all saved game progress at
         any time using the <em>"Reset Progress"</em> option inside the in-game Settings menu, by
@@ -191,15 +206,31 @@
     <section>
       <h2>4. Third-Party Advertising (Google AdMob)</h2>
       <p>
-        The App integrates <strong>Google AdMob</strong> to display optional rewarded video ads
-        (for example, reviving, earning bonus coins, refilling power-ups, or repairing a daily
-        streak) and occasional interstitial ads between completed levels.
+        The App integrates <strong>Google AdMob</strong> to display the following ad formats:
       </p>
+      <ul>
+        <li><strong>Banner ads</strong> displayed in a dedicated bar outside the active gameplay area.</li>
+        <li><strong>Interstitial ads</strong> shown occasionally between completed levels.</li>
+        <li>
+          <strong>Optional rewarded video ads</strong> (for example, reviving, earning bonus Space
+          Coins, refilling power-ups, swapping planets, triggering a Shake Storm, opening a timed
+          chest, unlocking sectors or worlds faster, activating a 2x boost or Endless Coin Pass, or
+          repairing a daily streak).
+        </li>
+      </ul>
       <p>
-        To serve, measure, and prevent fraud in ads, Google AdMob may automatically collect and
-        process certain data such as device advertising identifiers, IP address (for approximate
-        general location/country), device model, operating system version, diagnostic/crash data,
-        and ad interaction events. This processing is governed by Google's own policies:
+        To serve, measure, and protect against fraud in ads, Google AdMob may automatically collect
+        and share certain data, including:
+      </p>
+      <ul>
+        <li>Device advertising identifiers (such as the Google <strong>Advertising ID</strong>).</li>
+        <li>IP address (used to infer approximate location, such as country or region).</li>
+        <li>Ad interactions and in-app activity related to ad delivery.</li>
+        <li>Crash logs, diagnostics, device model, and operating system version.</li>
+      </ul>
+      <p>
+        This data is transmitted over encrypted connections (HTTPS/TLS) and processed under
+        Google's own policies:
       </p>
       <ul>
         <li>
@@ -214,41 +245,68 @@
         </li>
       </ul>
       <p>
-        You can reset or limit personalized advertising identifiers at any time through your
-        Android or iOS device privacy/ads settings.
+        <strong>Your ad privacy choices:</strong> You can reset, delete, or limit personalized
+        advertising via your Android device's <em>Settings &gt; Privacy &gt; Ads</em> (or the
+        equivalent privacy settings on your platform). Where required by regional privacy laws
+        (such as in the EEA, UK, or certain US states), you may also manage your consent choices
+        through the displayed consent prompt when available.
       </p>
     </section>
 
     <section>
       <h2>5. Children's Privacy</h2>
       <p>
-        Cosmos Merge is designed for a general audience. We do not knowingly collect personally
+        Cosmos Merge is intended for a general audience aged <strong>13 and older</strong> and is
+        not specifically directed to children under 13. We do not knowingly collect personally
         identifiable information from children under the age of 13 (or the applicable age of
-        digital consent in your region). If you believe a child has provided personal information
-        through a support message, please contact us so we can promptly delete it.
+        digital consent in your region). If you are a parent or guardian and believe a child has
+        provided personal information to us (for example, via email), please contact us and we will
+        promptly delete it.
       </p>
     </section>
 
     <section>
       <h2>6. Data Security</h2>
       <p>
-        Because gameplay data is stored locally on your device, protecting your device with
-        standard OS security updates helps protect your saved progress. Any network traffic used
-        by Google AdMob for serving ads is handled over encrypted connections (HTTPS/TLS).
+        All game progress is stored locally on your device and protected by local integrity
+        verification to help prevent accidental corruption or unauthorized modification. Because
+        we do not operate backend user accounts, keeping your device operating system up to date
+        helps safeguard your saved progress. Any network traffic used by Google AdMob is encrypted
+        in transit (HTTPS/TLS).
       </p>
     </section>
 
     <section>
       <h2>7. Permissions</h2>
       <p>
-        The App requests only the minimal network permissions required for ad delivery and
-        connectivity checks (<code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>). It does
-        not request camera, microphone, contacts, SMS, or precise location permissions.
+        The App uses only the minimal permissions required to check connectivity and display ads:
+      </p>
+      <ul>
+        <li><code>INTERNET</code> &mdash; used to load ads and open external policy links when you tap them.</li>
+        <li><code>ACCESS_NETWORK_STATE</code> &mdash; used to check whether an internet connection is available before requesting ads.</li>
+        <li>
+          <code>com.google.android.gms.permission.AD_ID</code> &mdash; merged automatically by the
+          Google Mobile Ads SDK on Android 13+ to support advertising delivery, measurement, and
+          fraud prevention.
+        </li>
+      </ul>
+      <p>
+        The App does <strong>not</strong> request camera, microphone, contacts, SMS, phone, storage,
+        or precise location permissions.
       </p>
     </section>
 
     <section>
-      <h2>8. Changes to This Privacy Policy</h2>
+      <h2>8. External Links</h2>
+      <p>
+        Inside the App's Settings menu, you may choose to open this Privacy Policy in your device's
+        browser. External websites linked from this page or from third-party advertisements operate
+        under their own privacy policies, and we are not responsible for their content or practices.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Changes to This Privacy Policy</h2>
       <p>
         We may update this Privacy Policy from time to time to reflect app updates, legal
         requirements, or changes to third-party services. Any updates will be published on this
@@ -257,7 +315,7 @@
     </section>
 
     <section>
-      <h2>9. Contact Us</h2>
+      <h2>10. Contact Us</h2>
       <p>
         If you have any questions, privacy inquiries, or requests regarding this Privacy Policy,
         please contact us at:
